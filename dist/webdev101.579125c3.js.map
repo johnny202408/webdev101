@@ -1,0 +1,1 @@
+{"mappings":"AAAA,kDAAkD;AAClD,QAAQ,GAAG,CAAC","sources":["src/index.js"],"sourcesContent":["// document.writeln(\"<h2>testing cloud 102</h2>\");\r\nconsole.log(\"Parcel is working!\");\r\n\r\n"],"names":[],"version":3,"file":"webdev101.579125c3.js.map","sourceRoot":"/__parcel_source_root/"}
